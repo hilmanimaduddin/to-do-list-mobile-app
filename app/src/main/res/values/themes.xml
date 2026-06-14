@@ -1,0 +1,31 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- ===== WARNA UTAMA (TOOLBAR) ===== -->
+        <!-- Menggunakan #235347 dari gambar -->
+        <item name="colorPrimary">#235347</item>
+
+        <!-- ===== WARNA STATUS BAR ===== -->
+        <!-- Menggunakan #0B2B26 dari gambar (lebih gelap) -->
+        <item name="colorPrimaryDark">#0B2B26</item>
+
+        <!-- ===== WARNA ACCENT (TOMBOL, CHECKBOX, DLL) ===== -->
+        <!-- Menggunakan #8EB69B dari gambar -->
+        <item name="colorAccent">#8EB69B</item>
+
+        <!-- ===== WARNA BACKGROUND ===== -->
+        <!-- Menggunakan #DAFIDE dari gambar (sangat terang) -->
+        <item name="android:windowBackground">#FFFFFF</item>
+
+        <!-- ===== WARNA BOTTOM NAVIGATION ===== -->
+        <item name="itemIconTint">#235347</item>
+        <item name="itemTextColor">#235347</item>
+
+
+    </style>
+
+    <style name="Theme.MyApp" parent="Base.Theme.MyApp" />
+</resources>
